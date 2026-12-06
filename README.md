@@ -33,4 +33,16 @@ Hyper-parameters are chosen by 5-fold task-level CV (stratified by repo, seed 0)
 - Gold nodes are found by matching removed/context lines of the reference patch to node source text (the graphs have no file paths or line numbers). 9 of 129 tasks only add new code and have no gold function nodes; they are reported at file level only.
 - Node→file membership is inferred from dotted ids and the patched file path.
 
+## What's in this repository
+
+| Folder | Contents |
+|---|---|
+| `evtok/` | The library: relevance scoring, selectors, gold labels, metrics, analysis, figures |
+| `tests/` | Unit tests (`python -m pytest -q tests`) |
+| `results/` | Committed outputs of the Tier A runs (`tier_a/`, `tier_a_ext/`, `tier_a_debug/`), the probe and the RL selector |
+| `notebook/` | Kaggle notebooks (Tier A reproduction, Gemma 4 localization probe) and the scripts that build them |
+| `paper/` | Write-up and figures |
+| `main_track/` | Main-track agent submissions (v1, v2): agent config, prompts, sub-agents, repo-localizer skill |
+| `docs/` | Feasibility plan and research log |
+
 Code licence: Apache-2.0.
